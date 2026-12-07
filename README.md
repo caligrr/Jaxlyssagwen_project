@@ -1,8 +1,7 @@
 # Jaxlyssagwen_project
 Alyssa, Gwen, and Jackson's bioinformatics project for a handbook of the following: bash/linux, R/DGE, and Python. 
 
-#this is the R/DGE branch by Gwen<img width="750" height="1500" alt="DGEtutorial_labeledvolcano" src="https://github.com/user-attachments/assets/1be5eab3-c36c-4348-b2d0-6ad2e30e2625" />
-<img width="750" height="1500" alt="DGEtutorial_labeledvolcano" src="https://github.com/user-attachments/assets/d00e82ab-fc5a-4b3f-9b2a-5c89e6dd5be1" />
+#this is the R/DGE branch by Gwen
 
 
 
